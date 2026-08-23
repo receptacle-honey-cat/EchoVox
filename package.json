@@ -1,0 +1,15 @@
+﻿{
+  "name": "audio-tweet-platform",
+  "version": "1.0.0",
+  "description": "Full-stack Voice/Audio Tweet Social Media Platform with Email OTP & Time Restriction",
+  "scripts": {
+    "start:server": "cd server && npm start",
+    "dev:server": "cd server && npm run dev",
+    "start:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "install:all": "npm --prefix server install && npm --prefix client install"
+  },
+  "keywords": ["audio-tweet", "voice-tweets", "email-otp", "nodemailer", "express", "react", "vite", "sqlite"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+﻿# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+server/.env
+
+# Build outputs
+client/dist/
+dist/
+
+# SQLite Database
+server/data/*.sqlite
+server/data/*.sqlite-journal
+data/
+
+# Uploaded Media (Temp files)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# System & Logs
+*.log
+.DS_Store
+Thumbs.db
+scripts/
